@@ -1,0 +1,35 @@
+# Femi Events: alle zoekmachines en AI-assistenten zijn welkom
+User-agent: *
+Allow: /
+# de checklist is enkel voor inschrijvers, niet voor zoekmachines
+Disallow: /assets/docs/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /assets/docs/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /assets/docs/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /assets/docs/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /assets/docs/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /assets/docs/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /assets/docs/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /assets/docs/
+
+Sitemap: https://www.femievents.be/sitemap.xml
