@@ -45,7 +45,12 @@
 (function () {
   var p = decodeURIComponent(location.pathname).replace(/\/+$/, "");
   var to = null;
-  if (/^\/(blog|post)\//.test(p)) to = "/journal.html";
+  if (/^\/post\/wat-moet-je-doen/.test(p)) to = "/blog-net-verloofd-eerste-stappen.html";
+  else if (/^\/post\/gratisweddingcheck/.test(p)) to = "/blog-weddingchecklist.html";
+  else if (/^\/post\/keuze-leveranciers/.test(p)) to = "/blog-leveranciers.html";
+  else if (/^\/post\/wat-elke-bruid/.test(p)) to = "/blog-emergency-kit.html";
+  else if (/^\/post\/hoe-ga-je-op-zoek/.test(p)) to = "/blog-trouwlocatie.html";
+  else if (/^\/(blog|post)\//.test(p)) to = "/journal.html";
   else if (/^\/product-page\//.test(p)) to = "/";
   else if (p === "/huwelijkscoördinatie") to = "/services.html#coordinatie";
   if (to) location.replace(to);

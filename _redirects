@@ -1,17 +1,19 @@
 # Oude Wix-adressen sturen bezoekers en Google door naar de nieuwe pagina's (301 = permanent)
 /home-2                        /                               301
-/about-4                       /about.html                     301
-/about-4-1                     /about.html                     301
+/about-4                       /portfolio-manon-filip.html     301
+/about-4-1                     /portfolio-elisabeth-tom.html   301
 /overfemievents                /about.html                     301
 /dienstenfemievents            /services.html                  301
+/diensten                      /services.html                  301
 /ceremoniesprekerhuwelijk      /services.html#ceremonie        301
 /weddingplannerhuwelijk        /services.html#planning         301
+/weddingplanninghuwelijk       /services.html#planning         301
 /huwelijkscoördinatie          /services.html#coordinatie      301
 /huwelijksco%C3%B6rdinatie     /services.html#coordinatie      301
 /weddingstylingfemievents      /services.html#styling          301
 /portfoliofemievents           /portfolio.html                 301
-/kopie-van-elisabeth-tom       /portfolio-elisabeth-tom.html   301
-/kopie-van-paulien-dieter      /portfolio-paulien-dieter.html                 301
+/kopie-van-elisabeth-tom       /portfolio-paulien-dieter.html  301
+/kopie-van-paulien-dieter      /portfolio-arianne-bram.html    301
 /kopie-van-manon-filip         /portfolio-manon-filip.html                 301
 /contact                       /inquire.html                   301
 /gratis-checklist              /checklist.html                 301
