@@ -575,3 +575,10 @@ dialog.werk h3{font-size:clamp(30px,3vw,42px);margin:12px 0 24px}
 /* menu past ook op lagere schermen */
 .menu li a{font-size:clamp(30px,min(4.6vw,6.4vh),64px)}
 .menu{overflow-y:auto}
+
+/* menufoto: vak in de verhouding van de foto (1331x2000), zodat het koppel er volledig op staat */
+@media (min-width:1001px){
+  .menu{grid-template-columns:min(66.55vh,52vw) 1fr}
+  .menu>.ph{height:100vh;position:sticky;top:0}
+  .menu>.ph img{object-position:12% 50%}
+}
